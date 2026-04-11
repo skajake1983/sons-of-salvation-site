@@ -3,74 +3,150 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="The Crying Rocks debut single - Purpose by Design" />
-  <title>The Crying Rocks - Purpose by Design</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #111;
-      color: #f2f2f2;
-      margin: 0;
-      padding: 0;
-      text-align: center;
-    }
-    header {
-      padding: 3rem 1rem;
-      background: #1a1a1a;
-    }
-    h1 {
-      margin: 0;
-      font-size: 2.5rem;
-    }
-    p {
-      font-size: 1.2rem;
-    }
-    section {
-      padding: 2rem 1rem;
-    }
-    .music-player {
-      margin: 2rem 0;
-    }
-    footer {
-      padding: 2rem 1rem;
-      background: #1a1a1a;
-      font-size: 0.9rem;
-      color: #888;
-    }
-    .social-links a {
-      color: #f2f2f2;
-      margin: 0 0.5rem;
-      text-decoration: none;
-    }
-  </style>
+  <meta name="description" content="Sons of Salvation — Modern country music rooted in faith, from Kingdom Frequency." />
+  <title>Sons of Salvation — Kingdom Frequency</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/artists.css" />
 </head>
-<body>
-  <header>
-    <h1>The Crying Rocks</h1>
-    <p>Debut Single: <strong>Purpose by Design</strong></p>
-  </header>
-<img src="Crying Rocks Album Cover.png" width="400" heigh="400" alt="Purpose by Design Cover" class="cover">
-  <section>
-    <h2>Listen Now</h2>
-   <iframe width="560" height="315" src="https://www.youtube.com/embed/H2p90xtJ4sE?si=VB2DHwwwtWTQQBcA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <h2>About the Song</h2>
-    <p>
-      "Purpose by Design" is an anthem for those chasing purpose, battling doubt, and walking in faith.
-      It's the debut release from The Crying Rocks — a band built on faith, grit, and a mission to help others find their calling.
-    </p>
+<body class="genre-modern-country">
+
+  <!-- ===== LINK BAR ===== -->
+  <div class="link-bar" role="navigation" aria-label="Music and social links">
+    <div class="container">
+      <a href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.5 17.3c-.2.3-.6.4-1 .2-2.7-1.6-6-2-10-1.1-.4.1-.8-.1-.9-.5-.1-.4.1-.8.5-.9 4.3-1 8.1-.6 11.1 1.2.4.3.5.7.3 1.1zm1.5-3.3c-.3.4-.8.6-1.2.3-3.1-1.9-7.7-2.4-11.3-1.3-.5.1-1-.1-1.2-.6-.1-.5.1-1 .6-1.2 4.1-1.3 9.2-.6 12.8 1.5.3.3.5.8.3 1.3zm.1-3.4c-3.7-2.2-9.8-2.4-13.3-1.3-.5.2-1.1-.1-1.3-.6-.2-.5.1-1.1.6-1.3 4-1.2 10.7-1 14.9 1.5.5.3.6.9.4 1.4-.3.4-.9.6-1.3.3z"/></svg> Spotify</a>
+      <a href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.7 12.4l-5.9 3.4c-.4.2-.8 0-.8-.5V8.6c0-.5.4-.7.8-.5l5.9 3.4c.4.3.4.7 0 .9zM12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0z"/></svg> Apple Music</a>
+      <a href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31.3 31.3 0 000 12a31.3 31.3 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31.3 31.3 0 0024 12a31.3 31.3 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg> YouTube</a>
+      <a href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm4.1 17.1c-.2.3-.5.4-.8.4-.2 0-.3 0-.5-.1l-4.3-2.5v5c0 .4-.3.7-.7.7h-.5c-.4 0-.7-.3-.7-.7V3.9c0-.4.3-.6.7-.6h.5c.4 0 .7.3.7.6v5l4.3-2.5c.4-.2.9-.1 1.1.3l.2.4c.2.4.1.9-.3 1.1L12.1 12l3.7 3.7c.4.2.5.7.3 1.1v.3z"/></svg> Amazon</a>
+      <a href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm0 4.3c1.1 0 2.1.2 3 .5v6.4l-3 1.8-3-1.8V4.8c.9-.3 1.9-.5 3-.5zm-6.5 4v3.5l3 1.7v3.5l-3 1.8c-1.4-1.6-2.3-3.7-2.3-6s.9-4.4 2.3-6v1.5zm3.5 9.2v-3.5l3 1.8 3-1.8v3.5l-3 1.7-3-1.7zm10 1.8l-3-1.8v-3.5l3-1.7V7.8c1.4 1.6 2.3 3.7 2.3 6s-.9 4.4-2.3 6v-.5z"/></svg> Tidal</a>
+      <span class="link-bar__sep" aria-hidden="true"></span>
+      <a href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.2 1.4C1.3 2.6.9 3.3.6 4.1.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.2 2.2.6 2.9.3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.6.5 2.9.6C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c1.3-.1 2.2-.2 2.9-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.6.6-2.9.1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.2-2.2-.6-2.9-.3-.8-.7-1.5-1.4-2.2C21.4 1.3 20.7.9 19.9.6c-.8-.3-1.6-.5-2.9-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg> Instagram</a>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <nav class="artist-nav">
+    <div class="container">
+      <a href="https://skajake1983.github.io/kingdom-frequency-site/" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        Kingdom Frequency
+      </a>
+      <span class="artist-nav__label">Artist</span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="artist-hero">
+    <img src="assets/hero/sons-of-salvation.png" alt="Sons of Salvation" class="artist-hero__img">
+    <div class="artist-hero__overlay"></div>
+    <div class="artist-hero__content">
+      <span class="artist-hero__genre">Modern Country</span>
+      <h1 class="artist-hero__name">Sons of Salvation</h1>
+      <p class="artist-hero__tagline">New boots, timeless truth</p>
+    </div>
   </section>
 
-  <section class="social-links">
-    <h2>Connect with Us</h2>
-    <p>
-      <a href="https://youtu.be/H2p90xtJ4sE">YouTube</a>  
-      <a href="https://open.spotify.com/track/1zPduCKMLpy28j5Z1yXBYk?si=876ffb231e0046bb">Spotify</a>
-      <a href="https://music.apple.com/us/album/purpose-by-design-single/1827847254">Apple Music</a>
-    </p>
+  <!-- Bio -->
+  <section class="section" id="bio">
+    <div class="container">
+      <div class="artist-bio reveal">
+        <span class="section-label">About</span>
+        <h2>The Story</h2>
+        <p>
+          Sons of Salvation blends contemporary country production with lyrics that dig deep into faith, redemption, and the pursuit of something greater. This is modern country for a new generation — big hooks, warm tones, and a message that sticks.
+        </p>
+        <p>
+          Whether it's a Friday night anthem or a Sunday morning hymn reimagined, Sons of Salvation finds the sacred in the everyday. They write about real life — the struggles, the victories, and the grace that holds it all together.
+        </p>
+      </div>
+    </div>
   </section>
 
-  <footer>
-    <a href="https://www.kingdomfrequency.studio" style="color: #f2f2f2";>&copy; 2025 Kingdom Frequency.</a>. All rights reserved. Produced with purpose. Inspired by faith.
+  <!-- Discography -->
+  <section class="section" id="discography" style="background:var(--surface);">
+    <div class="container">
+      <span class="section-label reveal">Discography</span>
+      <h2 class="reveal">Releases</h2>
+
+      <div class="discography-grid">
+        <div class="release-card reveal reveal-delay-1">
+          <img src="assets/covers/The Lord Came Back Album Cover.png" alt="The Lord Came Back" style="width:100%;aspect-ratio:1;object-fit:cover;">
+          <div class="release-card__info">
+            <h3 class="release-card__title">The Lord Came Back</h3>
+            <p class="release-card__year">2025</p>
+            <div class="platform-links">
+              <span class="platform-link">Spotify</span>
+              <span class="platform-link">Apple Music</span>
+              <span class="platform-link">YouTube Music</span>
+              <span class="platform-link">Amazon Music</span>
+              <span class="platform-link">Tidal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Track -->
+  <section class="section" id="featured">
+    <div class="container text-center">
+      <span class="section-label reveal">Featured</span>
+      <h2 class="reveal">Listen Now</h2>
+      <div class="featured-embed reveal">
+        <iframe
+          style="border-radius:12px"
+          src="https://open.spotify.com/embed/track/260e2B9jMqumhIT8tf43Gn?utm_source=generator&theme=0"
+          width="100%" height="352" frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Streaming Links -->
+  <section class="section" style="background:var(--surface);">
+    <div class="container text-center">
+      <span class="section-label reveal">Stream Everywhere</span>
+      <h2 class="reveal">Find Sons of Salvation</h2>
+      <div class="streaming-row reveal">
+        <a href="#" class="streaming-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.5 17.3c-.2.3-.6.4-1 .2-2.7-1.6-6-2-10-1.1-.4.1-.8-.1-.9-.5-.1-.4.1-.8.5-.9 4.3-1 8.1-.6 11.1 1.2.4.3.5.7.3 1.1zm1.5-3.3c-.3.4-.8.6-1.2.3-3.1-1.9-7.7-2.4-11.3-1.3-.5.1-1-.1-1.2-.6-.1-.5.1-1 .6-1.2 4.1-1.3 9.2-.6 12.8 1.5.3.3.5.8.3 1.3zm.1-3.4c-3.7-2.2-9.8-2.4-13.3-1.3-.5.2-1.1-.1-1.3-.6-.2-.5.1-1.1.6-1.3 4-1.2 10.7-1 14.9 1.5.5.3.6.9.4 1.4-.3.4-.9.6-1.3.3z"/></svg>
+          Spotify
+        </a>
+        <a href="#" class="streaming-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.7 12.4l-5.9 3.4c-.4.2-.8 0-.8-.5V8.6c0-.5.4-.7.8-.5l5.9 3.4c.4.3.4.7 0 .9zM12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0z"/></svg>
+          Apple Music
+        </a>
+        <a href="#" class="streaming-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31.3 31.3 0 000 12a31.3 31.3 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31.3 31.3 0 0024 12a31.3 31.3 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          YouTube Music
+        </a>
+        <a href="#" class="streaming-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm4.1 17.1c-.2.3-.5.4-.8.4-.2 0-.3 0-.5-.1l-4.3-2.5v5c0 .4-.3.7-.7.7h-.5c-.4 0-.7-.3-.7-.7V3.9c0-.4.3-.6.7-.6h.5c.4 0 .7.3.7.6v5l4.3-2.5c.4-.2.9-.1 1.1.3l.2.4c.2.4.1.9-.3 1.1L12.1 12l3.7 3.7c.4.2.5.7.3 1.1v.3z"/></svg>
+          Amazon Music
+        </a>
+        <a href="#" class="streaming-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm0 4.3c1.1 0 2.1.2 3 .5v6.4l-3 1.8-3-1.8V4.8c.9-.3 1.9-.5 3-.5zm-6.5 4v3.5l3 1.7v3.5l-3 1.8c-1.4-1.6-2.3-3.7-2.3-6s.9-4.4 2.3-6v1.5zm3.5 9.2v-3.5l3 1.8 3-1.8v3.5l-3 1.7-3-1.7zm10 1.8l-3-1.8v-3.5l3-1.7V7.8c1.4 1.6 2.3 3.7 2.3 6s-.9 4.4-2.3 6v-.5z"/></svg>
+          Tidal
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        &copy; 2025 <a href="https://www.kingdomfrequency.studio">Kingdom Frequency</a>. All rights reserved.
+      </div>
+    </div>
   </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
