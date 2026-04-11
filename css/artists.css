@@ -87,6 +87,7 @@
   border-radius: var(--radius);
   overflow: hidden;
   transition: transform var(--duration) var(--ease), box-shadow var(--duration) var(--ease);
+  max-width: 340px;
 }
 
 .release-card:hover {
